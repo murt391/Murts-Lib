@@ -15,3 +15,11 @@ Here is an example, paste this underneath your reference line!
 local Window = Library:CreateWindow("Script name")
 ```
 Be sure to change "Script name" to your scripts name!
+
+**Create a Tab:**
+To create a tab, you need to use the CreateTab function.
+Here is an example, paste this underneath your window line!
+```lua
+local MainTab = Window:CreateTab("Main")
+```
+Be sure to change "Main" to the name of your tab!
