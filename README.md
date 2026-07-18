@@ -9,7 +9,8 @@ local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/murt3
 ```
 
 **Create a Window:**
-To create a window, you need to use the CreateWindow function.\nHere is an example, paste this underneath your reference line!
+To create a window, you need to use the CreateWindow function.
+Here is an example, paste this underneath your reference line!
 ```lua
 local Window = Library:CreateWindow("Script name")
 ```
